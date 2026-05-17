@@ -1,0 +1,704 @@
+[
+  {
+    "id": "prop_truth_0",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "(¬(r) → (q → p))",
+    "assignment": {
+      "p": false,
+      "q": false,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "True",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_1",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "(r ∧ ¬(q))",
+    "assignment": {
+      "q": false,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "q": false,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": true
+        },
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_2",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "((r ∧ p) ↔ q)",
+    "assignment": {
+      "p": true,
+      "q": true,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_3",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "((p ∨ q) ∧ ¬(r))",
+    "assignment": {
+      "p": false,
+      "q": false,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_4",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "¬((p ∨ q))",
+    "assignment": {
+      "p": true,
+      "q": true
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true
+        },
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_5",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "((r ∨ q) ∨ p)",
+    "assignment": {
+      "p": true,
+      "q": false,
+      "r": true
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "True",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_6",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "¬((r ∨ q))",
+    "assignment": {
+      "q": false,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "True",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "q": false,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": true
+        },
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_7",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "((r ∨ p) ↔ (q ∨ p))",
+    "assignment": {
+      "p": false,
+      "q": true,
+      "r": false
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_8",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "((r ∨ q) ∨ (p ↔ q))",
+    "assignment": {
+      "p": false,
+      "q": false,
+      "r": true
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "True",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": false,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": false
+        },
+        "value": false
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "p": true,
+          "q": true,
+          "r": true
+        },
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "prop_truth_9",
+    "logic_type": "propositional",
+    "task_type": "truth_evaluation",
+    "points": 3,
+    "question_text": "Evaluate the formula under the given assignment.",
+    "formula": "(q → ¬(r))",
+    "assignment": {
+      "q": true,
+      "r": true
+    },
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_answer": "False",
+    "explanation": "The formula is evaluated recursively under the given truth assignment.",
+    "truth_table": [
+      {
+        "assignment": {
+          "q": false,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "q": false,
+          "r": true
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": false
+        },
+        "value": true
+      },
+      {
+        "assignment": {
+          "q": true,
+          "r": true
+        },
+        "value": false
+      }
+    ]
+  }
+]
